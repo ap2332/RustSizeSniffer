@@ -32,7 +32,8 @@ Im ersten Menü der Symbolleiste stehen 15 Sprachen zur Auswahl. RustSizeSniffer
 
 1. Öffne `RustSizeSniffer-1.1.7.exe`.
 2. Klicke in der Symbolleiste auf **Scanort wählen…**.
-3. Wähle ein Laufwerk oder einen Ordner und klicke auf **Scannen**.
+3. Wähle ein Laufwerk oder einen Ordner.
+4. Klicke auf **Scannen**.
 
 ## Diagramme lesen
 
@@ -72,3 +73,5 @@ Die Oberfläche ist von SpaceSniffer und TDP x-Ray Lite inspiriert. Der Großtei
 [Vollständige Anleitung](使用說明.txt) · [MIT-0](LICENSE-mit-0.md) OR [0BSD](LICENSE-0bsd.md) · [Hinweise zu Drittanbietern](THIRD-PARTY-NOTICES.txt) · [BBH Bartle, Google Sans & Noto Sans (OFL)](fonts/README.md)
 
 Die eigenen Projektinhalte stehen wahlweise unter [MIT-0](LICENSE-mit-0.md) OR [0BSD](LICENSE-0bsd.md).
+
+Diese Doppellizenz gilt nur für eigene Inhalte, zu deren Lizenzierung https://github.com/ap2332 berechtigt ist. Für Code, Daten, Ressourcen und Hinweise Dritter gelten weiterhin die bestehenden Bedingungen.

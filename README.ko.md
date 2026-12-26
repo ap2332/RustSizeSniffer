@@ -32,7 +32,8 @@ RustSizeSniffer — 저장 공간을 차지하는 파일과 폴더를 찾아주�
 
 1. `RustSizeSniffer-1.1.7.exe`를 엽니다.
 2. 도구 모음에서 **검사 위치 선택…**을 클릭합니다.
-3. 드라이브나 폴더를 선택한 뒤 **검사**을 클릭합니다.
+3. 드라이브나 폴더를 선택합니다.
+4. **검사**를 클릭합니다.
 
 ## 차트 읽는 법
 
@@ -72,3 +73,5 @@ cargo test --locked --release
 [전체 사용 설명서](使用說明.txt) · [MIT-0](LICENSE-mit-0.md) OR [0BSD](LICENSE-0bsd.md) · [타사 라이선스 고지](THIRD-PARTY-NOTICES.txt) · [BBH Bartle, Google Sans & Noto Sans (OFL)](fonts/README.md)
 
 프로젝트의 자체 제작 부분에는 [MIT-0](LICENSE-mit-0.md) OR [0BSD](LICENSE-0bsd.md) 중 하나를 선택해 적용할 수 있습니다.
+
+이 이중 라이선스는 https://github.com/ap2332 가 라이선스를 부여할 권리가 있는 자체 제작 부분에만 적용됩니다. 제3자의 코드, 데이터, 자산, 고지에는 기존 조건이 그대로 적용됩니다.

@@ -32,7 +32,8 @@ RustSizeSniffer 是一款輕量、免安裝的 Windows 磁碟空間分析工具�
 
 1. 開啟 `RustSizeSniffer-1.1.7.exe`。
 2. 點選工具列上的 **選擇掃描位置…**。
-3. 選取磁碟機或資料夾，再按 **掃描**。
+3. 選取磁碟機或資料夾。
+4. 按 **掃描**。
 
 ## 怎麼看圖表
 
@@ -72,3 +73,5 @@ cargo test --locked --release
 [完整使用說明](使用說明.txt) · [MIT-0](LICENSE-mit-0.md) OR [0BSD](LICENSE-0bsd.md) · [第三方授權](THIRD-PARTY-NOTICES.txt) · [BBH Bartle, Google Sans & Noto Sans (OFL)](fonts/README.md)
 
 本專案的原創內容採雙授權，可擇一使用：[MIT-0](LICENSE-mit-0.md) OR [0BSD](LICENSE-0bsd.md)。
+
+此雙授權僅適用於 https://github.com/ap2332 有權授權的原創內容。第三方程式碼、資料、素材及聲明仍適用原有條款。

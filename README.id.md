@@ -32,7 +32,8 @@ Pilih salah satu dari 15 bahasa di menu paling kiri pada bilah alat. RustSizeSni
 
 1. Buka `RustSizeSniffer-1.1.7.exe`.
 2. Klik **Pilih lokasi…** pada bilah alat.
-3. Pilih kandar atau folder, lalu klik **Pindai**.
+3. Pilih kandar atau folder.
+4. Klik **Pindai**.
 
 ## Membaca diagram
 
@@ -72,3 +73,5 @@ Antarmukanya terinspirasi oleh SpaceSniffer dan TDP x-Ray Lite. Sebagian besar k
 [Panduan pengguna lengkap](使用說明.txt) · [MIT-0](LICENSE-mit-0.md) OR [0BSD](LICENSE-0bsd.md) · [Pemberitahuan pihak ketiga](THIRD-PARTY-NOTICES.txt) · [BBH Bartle, Google Sans & Noto Sans (OFL)](fonts/README.md)
 
 Materi asli proyek ini dilisensikan dengan pilihan [MIT-0](LICENSE-mit-0.md) OR [0BSD](LICENSE-0bsd.md).
+
+Lisensi ganda ini hanya berlaku untuk materi asli yang berhak dilisensikan oleh https://github.com/ap2332. Kode, data, aset, dan pemberitahuan pihak ketiga tetap tunduk pada ketentuan yang berlaku.

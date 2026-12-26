@@ -32,7 +32,8 @@ Dùng menu ngoài cùng bên trái để chọn một trong 15 ngôn ngữ. Rust
 
 1. Mở `RustSizeSniffer-1.1.7.exe`.
 2. Trên thanh công cụ, nhấp **Chọn vị trí…**.
-3. Chọn ổ đĩa hoặc thư mục, rồi nhấp **Quét**.
+3. Chọn ổ đĩa hoặc thư mục.
+4. Nhấp **Quét**.
 
 ## Cách đọc biểu đồ
 
@@ -72,3 +73,5 @@ Giao diện lấy cảm hứng từ SpaceSniffer và TDP x-Ray Lite. Phần lớ
 [Hướng dẫn sử dụng đầy đủ](使用說明.txt) · [MIT-0](LICENSE-mit-0.md) OR [0BSD](LICENSE-0bsd.md) · [Thông báo của bên thứ ba](THIRD-PARTY-NOTICES.txt) · [BBH Bartle, Google Sans & Noto Sans (OFL)](fonts/README.md)
 
 Nội dung gốc của dự án được cấp phép theo một trong hai giấy phép: [MIT-0](LICENSE-mit-0.md) OR [0BSD](LICENSE-0bsd.md).
+
+Hai giấy phép chỉ áp dụng cho nội dung gốc mà https://github.com/ap2332 có quyền cấp phép. Mã, dữ liệu, tài nguyên và thông báo của bên thứ ba vẫn tuân theo các điều khoản hiện hành.

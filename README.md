@@ -2,72 +2,78 @@
 
 **English** · [繁體中文（台灣）](README.zh-TW.md) · [简体中文（中国）](README.zh-CN.md) · [Español](README.es.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Français](README.fr.md) · [Português (Brasil)](README.pt-BR.md) · [Русский](README.ru.md) · [Italiano](README.it.md) · [العربية](README.ar.md) · [Bahasa Indonesia](README.id.md) · [Tiếng Việt](README.vi.md) · [Türkçe](README.tr.md)
 
-RustSizeSniffer is a lightweight, portable app that turns your drive or folder into an interactive picture. Download it, open it, and scan—no installation needed.
+RustSizeSniffer is a lightweight, portable Windows application. It shows the contents of a drive or folder in interactive charts. You do not need to install it.
 
 [**Download RustSizeSniffer 1.1.7 (Windows x64)**](https://github.com/ap2332/RustSizeSniffer/releases/download/v1.1.7/RustSizeSniffer-1.1.7.exe)
 
 ## ⚠️ If Windows SmartScreen prevents the app from opening
 
 > [!WARNING]
-> **Security reminder** — Before you run it, verify that you downloaded the file from the project’s [official GitHub Releases page](https://github.com/ap2332/RustSizeSniffer/releases/latest).
+> **Security reminder:** Before you run the application, make sure that the file is from the [official GitHub Releases page](https://github.com/ap2332/RustSizeSniffer/releases/latest).
 >
-> Select **More info** → **Run anyway**.
+> Select **More info**.
+> Select **Run anyway**.
 >
-> The app is unsigned. I can’t afford the annual code-signing fee of about US$300. Thank you for your understanding and support!
+> The application has no digital signature. I cannot pay the annual code-signing fee of approximately US$300. Thank you for your support.
 
 | Treemap | Sunburst |
 | :---: | :---: |
 | [![Treemap](assets/treemap.png)](assets/treemap.png) | [![Sunburst](assets/sunburst.png)](assets/sunburst.png) |
 
-With sufficient access, full NTFS drive scans read the Master File Table (MFT). Other scans automatically use directory traversal.
+If the application has sufficient access, a full NTFS drive scan uses the Master File Table (MFT). Other scans use directory traversal automatically.
 
 > [!TIP]
-> A mostly useless tip: Scanning as administrator can save about 3 seconds (yes, 3 whole seconds).
+> A scan with administrator permissions can save approximately 3 seconds.
 
-In [separate tests on the same drive](BENCHMARK.md), RustSizeSniffer finished an MFT scan as administrator in 2.151 s. With standard permissions, SpaceSniffer reported an error after about 230.6 s without finishing. The wait for the error was **at least 100×** the MFT scan time.
+In [separate tests on the same drive](BENCHMARK.md), RustSizeSniffer finished an MFT scan as administrator in 2.151 s. With standard permissions, SpaceSniffer reported an error after about 230.6 s without finishing. The time before the error was **at least 100×** the MFT scan time.
 
 ## Quick start
 
-Use the first menu on the toolbar to switch between 15 languages. RustSizeSniffer starts in your Windows display language when supported and remembers your choice.
+Use the first menu on the toolbar to switch between 15 languages. If the application supports your Windows display language, it uses that language at startup. It saves your language selection.
 
 1. Open `RustSizeSniffer-1.1.7.exe`.
 2. Click **Select scan location…** on the toolbar.
-3. Select a drive or folder, then click **Scan**.
+3. Select a drive or folder.
+4. Click **Scan**.
 
 ## Reading the charts
 
-Warm-colored rectangles represent folders; blue rectangles represent files. The larger the rectangle, the larger the logical size of the item.
+Rectangles in warm colors show folders. Blue rectangles show files. The larger the rectangle, the larger the logical size of the item.
 
-Choose **Sunburst** to see each folder level as a ring. The angle shows its share of the displayed total. Hover for details. Double-click a folder to move its sector to the center. It keeps its color as the folder’s contents unfold in the surrounding rings. Click the center to go back.
+Choose **Sunburst** to see each folder level as a ring. The angle shows its share of the displayed total. Move the pointer over a sector to see its details. Double-click a folder to move its sector to the center. The sector keeps its color while the surrounding rings show the contents of the folder. Click the center to go back.
 
 The path menu shows one folder name per level, from the scan root to the current folder. Select a level to go back.
 
-**Root** returns to the scan location. Filtering hides free and unread space until you clear the filter. **Square root** scales rectangle areas and sector angles by the square root of each item’s size. This makes smaller items easier to see. Sizes and percentages stay accurate.
+**Root** returns to the scan location. When the filter is active, it hides free and unread space. **Square root** scales rectangle areas and sector angles by the square root of each item’s size. This makes smaller items easier to see. The sizes and percentages do not change.
 
 | Action | Result |
 | --- | --- |
-| Single-click a folder | Selects the folder immediately and expands it in place after 0.3 seconds. The previously expanded branch collapses when you switch to another branch. |
+| Single-click a folder | Selects the folder immediately. Expands it in place after 0.3 seconds. The previously expanded branch collapses when you switch to another branch. |
 | Double-click a folder | Zooms into the folder. Use **Up** or the path menu to go back. |
 | **−** / **+** | Adjusts the depth shown across the whole treemap. The default is level 3. |
 | Filter by name | Filters the items at the current level. |
-| Right-click an item | Locate the item in File Explorer, copy its full path, or confirm sending it to the Recycle Bin. |
+| Right-click an item | You can locate the item in File Explorer or copy its full path. You can also confirm a move to the Recycle Bin. |
 
-Use **Show free space** to toggle both free and unread space. In the sunburst, these sectors stop at the global depth even if you expand a branch farther. Select **Filter** to open a full-width second row. Press Enter to collapse it or × to clear it. **About & licenses** is at the bottom right. Unread space is displayed as an estimate when it reaches the display threshold. The scan itself is read-only.
+Use **Show free space** to show or hide free and unread space. In the sunburst, these sectors stop at the global depth even if you expand a branch farther. Select **Filter** to open a full-width second row. Press Enter to close the filter row. Click × to clear the filter. **About & licenses** is at the bottom right. When unread space reaches the display threshold, the application shows its estimated size. The scan itself is read-only.
 
 ## Build from source
 
-Install **Rust 1.85.1 or later** and the matching Windows x64 toolchain on Windows, then run these commands in the repository root:
+On Windows, install **Rust 1.85.1 or later**.
+
+Install the matching Windows x64 toolchain.
+
+Run these commands in the repository root:
 
 ```powershell
 cargo build --locked --release
 cargo test --locked --release
 ```
 
-The executable is built at `target/release/rustsizesniffer.exe`. For a GNU target, also install a compatible MinGW-w64 assembler.
+The build creates the executable at `target/release/rustsizesniffer.exe`. For a GNU target, also install a compatible MinGW-w64 assembler.
 
 ## About the project
 
-The interface was inspired by SpaceSniffer and TDP x-Ray Lite. Most of the code was generated by AI.
+SpaceSniffer and TDP x-Ray Lite were the sources of inspiration for the interface. AI generated most of the code.
 
 [Full user guide](使用說明.txt) · [MIT-0](LICENSE-mit-0.md) OR [0BSD](LICENSE-0bsd.md) · [Third-party notices](THIRD-PARTY-NOTICES.txt) · [BBH Bartle, Google Sans & Noto Sans (OFL)](fonts/README.md)
 

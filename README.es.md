@@ -32,7 +32,8 @@ El primer menú de la barra permite elegir entre 15 idiomas. RustSizeSniffer usa
 
 1. Abre `RustSizeSniffer-1.1.7.exe`.
 2. En la barra de herramientas, haz clic en **Elegir ubicación…**.
-3. Selecciona una unidad o carpeta y haz clic en **Analizar**.
+3. Selecciona una unidad o carpeta.
+4. Haz clic en **Analizar**.
 
 ## Cómo leer los gráficos
 
@@ -72,3 +73,5 @@ La interfaz está inspirada en SpaceSniffer y TDP x-Ray Lite. La mayor parte del
 [Guía completa](使用說明.txt) · [MIT-0](LICENSE-mit-0.md) OR [0BSD](LICENSE-0bsd.md) · [Avisos de terceros](THIRD-PARTY-NOTICES.txt) · [BBH Bartle, Google Sans & Noto Sans (OFL)](fonts/README.md)
 
 El material original del proyecto se ofrece bajo [MIT-0](LICENSE-mit-0.md) OR [0BSD](LICENSE-0bsd.md), a tu elección.
+
+Esta licencia dual solo se aplica al material original que https://github.com/ap2332 tiene derecho a licenciar. El código, los datos, los recursos y los avisos de terceros conservan sus condiciones vigentes.
