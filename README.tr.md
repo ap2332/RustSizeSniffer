@@ -32,8 +32,7 @@ Araç çubuğunun solundaki menüden 15 dil arasından seçim yapın. RustSizeSn
 
 1. `RustSizeSniffer-1.1.7.exe` dosyasını açın.
 2. Araç çubuğunda **Konum seç…** düğmesine tıklayın.
-3. Bir sürücü veya klasör seçin.
-4. **Tara** düğmesine tıklayın.
+3. Bir sürücü veya klasör seçip **Tara** düğmesine tıklayın.
 
 ## Grafikleri okuma
 
@@ -73,5 +72,3 @@ Arayüz SpaceSniffer ve TDP x-Ray Lite’tan esinlenmiştir. Kodun çoğu yapay 
 [Tam kullanım kılavuzu](使用說明.txt) · [MIT-0](LICENSE-mit-0.md) OR [0BSD](LICENSE-0bsd.md) · [Üçüncü taraf bildirimleri](THIRD-PARTY-NOTICES.txt) · [BBH Bartle, Google Sans & Noto Sans (OFL)](fonts/README.md)
 
 Projenin özgün içeriği için [MIT-0](LICENSE-mit-0.md) OR [0BSD](LICENSE-0bsd.md) lisanslarından birini seçebilirsiniz.
-
-Bu çift lisans yalnızca https://github.com/ap2332 adresinin lisanslama hakkına sahip olduğu özgün içerik için geçerlidir. Üçüncü taraf kodları, verileri, varlıkları ve bildirimleri mevcut koşullarını korur.

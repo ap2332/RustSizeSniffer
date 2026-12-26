@@ -1,8 +1,8 @@
 # RustSizeSniffer fonts
 
-RustSizeSniffer bundles [Google Sans](https://fonts.google.com/specimen/Google+Sans) as its primary UI font. The app includes the [original variable font](https://github.com/google/fonts/tree/main/ofl/googlesans) without changes under the [SIL Open Font License 1.1](GoogleSans-OFL.txt).
+RustSizeSniffer bundles [Google Sans](https://fonts.google.com/specimen/Google+Sans) as its primary UI font. The [original variable font](https://github.com/google/fonts/tree/main/ofl/googlesans) is included unchanged under the [SIL Open Font License 1.1](GoogleSans-OFL.txt).
 
-For characters not in the primary font, RustSizeSniffer also uses installed Windows fonts and offline UI subsets. The Google Fonts CSS API supplies the subsets through the `text` parameter.
+For characters missing from the primary font, RustSizeSniffer also uses installed Windows fonts and offline UI subsets served by the Google Fonts CSS API using the `text` parameter.
 
 | Family | License |
 | --- | --- |
@@ -12,8 +12,8 @@ For characters not in the primary font, RustSizeSniffer also uses installed Wind
 | [Noto Sans KR](https://fonts.google.com/specimen/Noto+Sans+KR) | [OFL](notosanskr-OFL.txt) |
 | [Noto Sans Arabic](https://fonts.google.com/specimen/Noto+Sans+Arabic) | [OFL](notosansarabic-OFL.txt) |
 
-The app makes no network requests for fonts. Open **About & licenses** at the bottom right for license texts. For a file name with characters not in the bundled fonts, the application uses installed fonts.
+The app makes no network requests for fonts. Open **About & licenses** at the bottom right for license texts. File names containing characters beyond the bundled coverage depend on installed fonts.
 
-After you change translations, run `cargo test --locked --release --bin rustsizesniffer fonts_cover` to check the labels with and without system fonts.
+When changing translations, run `cargo test --locked --release --bin rustsizesniffer fonts_cover` to check the labels with and without system fonts.
 
-The wordmark uses [BBH Bartle](https://fonts.google.com/specimen/BBH+Bartle) ([OFL 1.1](BBHBartle-OFL.txt)). The project includes only the rendered wordmark.
+The wordmark uses [BBH Bartle](https://fonts.google.com/specimen/BBH+Bartle) ([OFL 1.1](BBHBartle-OFL.txt)). Only the rendered wordmark is included.

@@ -32,8 +32,7 @@ RustSizeSniffer — Windows の容量を使っているファイルやフォル�
 
 1. `RustSizeSniffer-1.1.7.exe` を開きます。
 2. ツールバーの **スキャン先を選択…**をクリックします。
-3. ドライブまたはフォルダーを選びます。
-4. **スキャン**をクリックします。
+3. ドライブまたはフォルダーを選び、**スキャン**をクリックします。
 
 ## グラフの見方
 
@@ -73,5 +72,3 @@ cargo test --locked --release
 [詳しい使い方](使用說明.txt) · [MIT-0](LICENSE-mit-0.md) OR [0BSD](LICENSE-0bsd.md) · [サードパーティーのライセンス](THIRD-PARTY-NOTICES.txt) · [BBH Bartle, Google Sans & Noto Sans (OFL)](fonts/README.md)
 
 このプロジェクトのオリジナル部分は、[MIT-0](LICENSE-mit-0.md) OR [0BSD](LICENSE-0bsd.md) のいずれかを選んで利用できます。
-
-この二重ライセンスは、https://github.com/ap2332 がライセンスを付与する権利を持つオリジナル部分にのみ適用されます。第三者のコード、データ、素材、告知には既存の条件が引き続き適用されます。
